@@ -1,0 +1,964 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* =========================================
+   CONECTA - ESTILOS GENERALES
+========================================= */
+
+:root {
+    --alegria: #E5C51B;
+    --tristeza: #4541D9;
+    --enojo: #E34D3E;
+    --miedo: #15965A;
+    --ansiedad: #7770D8;
+    --frustracion: #E58B62;
+
+    --fondo: #FFF9F0;
+    --blanco: #FFFFFF;
+    --texto: #34343D;
+    --secundario: #77737C;
+    --principal: #514B59;
+    --borde: #EEE3D7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg, #FFF9F0, #F9F0FF, #EFFAFF);
+    color: var(--texto);
+}
+
+section {
+    scroll-margin-top: 100px;
+    transition: .3s ease;
+}
+
+h1, h2, h3 {
+    color: var(--principal);
+}
+
+h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: var(--secundario);
+    margin: 0 auto 40px;
+    max-width: 700px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   1. MENÚ DE NAVEGACIÓN
+========================================= */
+
+header {
+    background: #FFFFFF;
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 3px 15px #0000000A;
+    border-bottom: 1px solid var(--borde);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--principal);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a,
+.menu a {
+    text-decoration: none;
+    color: #55515B;
+    font-size: 12px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover,
+.menu a:hover {
+    color: #D52CCB;
+}
+
+/* =========================================
+   2. PORTADA PRINCIPAL
+========================================= */
+
+.hero {
+    padding: 85px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    flex-wrap: wrap;
+    background: linear-gradient(120deg, #F5EAF5, #E8F5FA, #FFF1DF);
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.etiqueta {
+    display: inline-block;
+    background: #FFFFFF;
+    padding: 9px 18px;
+    border-radius: 30px;
+    color: var(--principal);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.2;
+    margin: 25px 0;
+    color: var(--texto);
+}
+
+.hero p {
+    margin-bottom: 15px;
+    line-height: 1.9;
+    color: #68636B;
+    font-size: 14px;
+}
+
+.boton {
+    display: inline-block;
+    background: var(--principal);
+    color: #FFFFFF;
+    padding: 14px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.boton:hover {
+    background: #766A83;
+    transform: translateY(-3px);
+}
+
+.hero-img {
+    flex: 0 1 330px;
+    min-height: 310px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #E8DFF0, #DDEEF2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--texto);
+    padding: 30px;
+}
+
+.circulo {
+    background: #FFFFFF80;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 75px;
+    margin-bottom: 20px;
+}
+
+.hero-img h2 {
+    font-size: 25px;
+}
+
+.hero-img p {
+    color: #55515B;
+    margin-top: 10px;
+}
+
+/* =========================================
+   3. SECCIÓN DE LAS 6 EMOCIONES
+========================================= */
+
+.seccion {
+    padding: 75px 8%;
+    background: transparent;
+}
+
+.grid-emociones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* TARJETAS */
+
+.card {
+    background: #FFFFFF;
+    padding: 0 0 24px;
+    border: 2px solid transparent;
+    border-radius: 20px;
+    text-align: left;
+    box-shadow: 0 8px 22px rgba(65, 45, 75, .10);
+    overflow: hidden;
+    transition: .3s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 13px 28px rgba(65, 45, 75, .18);
+}
+
+/* COLORES DE CADA EMOCIÓN */
+
+.card.alegria {
+    border-color: var(--alegria);
+    background: linear-gradient(180deg, #FFFCE1, #FFFFFF 65%);
+}
+
+.card.tristeza {
+    border-color: var(--tristeza);
+    background: linear-gradient(180deg, #ECEBFF, #FFFFFF 65%);
+}
+
+.card.enojo {
+    border-color: var(--enojo);
+    background: linear-gradient(180deg, #FFE8E8, #FFFFFF 65%);
+}
+
+.card.miedo {
+    border-color: var(--miedo);
+    background: linear-gradient(180deg, #E8F8E9, #FFFFFF 65%);
+}
+
+.card.ansiedad {
+    border-color: var(--ansiedad);
+    background: linear-gradient(180deg, #ECEBFF, #FFFFFF 65%);
+}
+
+.card.frustracion {
+    border-color: var(--frustracion);
+    background: linear-gradient(180deg, #FFF0E7, #FFFFFF 65%);
+}
+
+/* IMÁGENES */
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.card h3 {
+    font-size: 21px;
+    margin: 20px 22px 10px;
+    color: var(--texto);
+}
+
+.card p {
+    font-size: 13px;
+    color: var(--secundario);
+    line-height: 1.8;
+    margin: 0 22px;
+}
+
+/* BOTONES DE EMOCIONES */
+
+.card button {
+    margin-left: 22px;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 20px;
+    color: #FFFFFF;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.card.alegria button { background: #C5A900; }
+.card.tristeza button { background: #4541D9; }
+.card.enojo button { background: #D94336; }
+.card.miedo button { background: #078C45; }
+.card.ansiedad button { background: #6D64C7; }
+.card.frustracion button { background: #D77A50; }
+
+.card button:hover {
+    transform: scale(1.05);
+    filter: brightness(.92);
+}
+
+/* =========================================
+   4. BOTONES GENERALES
+========================================= */
+
+button {
+    background: var(--principal);
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: .3s;
+}
+
+button:hover {
+    background: #766A83;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   5. RESULTADO Y DETALLE DE EMOCIONES
+========================================= */
+
+.resultado {
+    background: #FFFFFF;
+    padding: 35px;
+    margin-top: 35px;
+    border-radius: 16px;
+    border-top: 7px solid #D9D3E7;
+    box-shadow: 0 5px 20px #00000009;
+    transition: .3s;
+    line-height: 1.8;
+}
+
+.resultado > h3 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 23px;
+}
+
+.resultado > p {
+    text-align: center;
+    color: var(--secundario);
+}
+
+.detalle-emocion h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.descripcion-emocion {
+    max-width: 800px;
+    margin: 0 auto 30px;
+    text-align: center;
+    line-height: 1.9;
+    color: #666176;
+    font-size: 14px;
+}
+
+.detalle-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.detalle-card {
+    background: #F8F7F5;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid var(--borde);
+}
+
+.detalle-card h3 {
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.detalle-card ul {
+    padding-left: 20px;
+}
+
+.detalle-card li {
+    color: #686477;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.detalle-card.recomendacion {
+    background: #F1EFEB;
+    border-color: #DDD8CF;
+}
+
+.nota-emocion {
+    background: #F5F3EF;
+    padding: 18px;
+    margin-top: 25px;
+    border-radius: 12px;
+    text-align: center;
+    color: #625A75;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   6. CONSEJOS
+========================================= */
+
+.consejos {
+    padding: 75px 8%;
+    background: linear-gradient(120deg, #F3EAF6, #EAF5F7);
+}
+
+.consejo-item {
+    background: #FFFFFF;
+    padding: 25px 30px;
+    border-radius: 16px;
+    margin-bottom: 18px;
+    box-shadow: 0 3px 15px #00000008;
+    border-left: 5px solid #B9B1A5;
+    transition: .3s;
+}
+
+.consejo-item:hover {
+    transform: translateX(5px);
+}
+
+.consejo-item h3 {
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.consejo-item ul {
+    padding-left: 22px;
+}
+
+.consejo-item li {
+    margin: 10px 0;
+    color: #666176;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   7. SITUACIONES ESCOLARES
+========================================= */
+
+.escolar {
+    padding: 75px 8%;
+    background: transparent;
+}
+
+.situacion {
+    background: #FFFFFF;
+    padding: 25px;
+    border-radius: 16px;
+    transition: .3s;
+    border: 1px solid var(--borde);
+}
+
+.situacion:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #00000012;
+}
+
+.situacion h3 {
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.situacion p {
+    color: #706C7B;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+/* =========================================
+   8. ACTIVIDADES
+========================================= */
+
+.actividades {
+    padding: 75px 8%;
+    background: linear-gradient(120deg, #FFF1E8, #F2EAFE);
+}
+
+.actividad {
+    margin: 18px auto;
+    max-width: 850px;
+    background: #FFFFFF;
+    padding: 25px;
+    border-radius: 16px;
+    border-left: 6px solid #B9B1A5;
+    transition: .3s;
+}
+
+.actividad:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.actividad h3 {
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.actividad p {
+    color: #706C7B;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   9. TEST EMOCIONAL
+========================================= */
+
+.test {
+    padding: 75px 8%;
+    background: linear-gradient(120deg, #EDEAFF, #E7F7F5);
+    text-align: center;
+}
+
+.test > p {
+    color: var(--secundario);
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.test label {
+    display: block;
+    text-align: left;
+    max-width: 550px;
+    margin: 22px auto 9px;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--principal);
+}
+
+.test select {
+    width: 100%;
+    max-width: 550px;
+    padding: 14px;
+    border: 1px solid #D9D4CB;
+    border-radius: 10px;
+    background: #FFFFFF;
+    color: #555555;
+    outline: none;
+    font-size: 14px;
+}
+
+.test select:focus {
+    border-color: #8D8174;
+}
+
+#resultado-test {
+    max-width: 550px;
+    margin: 25px auto 0;
+    padding: 22px;
+    background: #FFFFFF;
+    border-radius: 15px;
+    line-height: 1.8;
+    color: #625A75;
+}
+
+#resultado-test h3 {
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   10. FRASES POSITIVAS
+========================================= */
+
+.frase {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(120deg, #FBE7EF, #E9E7FA, #E4F4F5);
+}
+
+.frase p {
+    font-size: 19px;
+    color: #625A62;
+    margin-top: 20px;
+    line-height: 1.8;
+}
+
+.frase button {
+    background: var(--principal);
+}
+
+/* =========================================
+   11. PIE DE PÁGINA
+========================================= */
+
+footer {
+    background: #34343D;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 40px 20px;
+    line-height: 2;
+}
+
+footer h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+    color: #FFFFFF;
+}
+
+footer p {
+    color: #DDD9D2;
+    font-size: 13px;
+}
+
+footer small {
+    color: #C9C4BC;
+    font-size: 12px;
+}
+
+/* =========================================
+   12. IMÁGENES RESPONSIVAS
+========================================= */
+
+img {
+    max-width: 100%;
+}
+
+/* =========================================
+   13. ACTIVIDADES INTERACTIVAS
+========================================= */
+
+.interactivo {
+    width: 90%;
+    max-width: 1100px;
+    margin: 60px auto;
+    color: var(--texto);
+}
+
+.interactivo-encabezado {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.interactivo-encabezado span {
+    color: var(--principal);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.interactivo-encabezado h2 {
+    font-size: 32px;
+    margin: 12px 0;
+    background: linear-gradient(90deg, #F59A19, #D52CCB, #36B9EA);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.interactivo-encabezado p {
+    color: var(--secundario);
+    line-height: 1.6;
+}
+
+.interactivo-bloque {
+    background: #FFFFFF;
+    border: 1px solid var(--borde);
+    border-radius: 22px;
+    padding: 28px;
+    margin-bottom: 28px;
+    box-shadow: 0 8px 25px rgba(65, 45, 75, .10);
+    position: relative;
+    overflow: hidden;
+}
+
+.interactivo-bloque h3 {
+    color: var(--principal);
+    font-size: 23px;
+    margin-top: 0;
+}
+
+.interactivo-bloque p {
+    line-height: 1.6;
+    color: var(--secundario);
+}
+
+/* SELECTOR DE LAS SEIS EMOCIONES */
+
+.emociones-selector {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: 22px;
+}
+
+.opcion-emocion {
+    padding: 15px 10px;
+    border: 2px solid var(--borde);
+    border-radius: 12px;
+    background: #FFFFFF;
+    color: var(--texto);
+    font-weight: 700;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.opcion-emocion:nth-child(1) { border-color: var(--alegria); }
+.opcion-emocion:nth-child(2) { border-color: var(--tristeza); }
+.opcion-emocion:nth-child(3) { border-color: var(--enojo); }
+.opcion-emocion:nth-child(4) { border-color: var(--miedo); }
+.opcion-emocion:nth-child(5) { border-color: var(--ansiedad); }
+.opcion-emocion:nth-child(6) { border-color: var(--frustracion); }
+
+.opcion-emocion:hover {
+    color: #FFFFFF;
+    background: #514B59;
+    transform: translateY(-4px);
+}
+
+.opcion-emocion:focus-visible,
+.boton-interactivo:focus-visible,
+.boton-secundario:focus-visible {
+    outline: 3px solid #514B59;
+    outline-offset: 3px;
+}
+
+/* RESULTADOS INTERACTIVOS */
+
+.resultado-interactivo {
+    background: linear-gradient(120deg, #FFF4D9, #FCEAFF, #E8F8FF);
+    border-left: 6px solid #D52CCB;
+    border-radius: 13px;
+    padding: 20px;
+    margin-top: 20px;
+    line-height: 1.6;
+    min-height: 20px;
+    animation: aparecer .4s ease;
+}
+
+/* PREGUNTAS Y JUEGOS */
+
+.pregunta-test,
+.juego-pregunta {
+    background: linear-gradient(120deg, #FFF9F0, #F8F1FF);
+    padding: 18px;
+    border: 1px solid #E9DDF2;
+    border-radius: 15px;
+    margin: 17px 0;
+    transition: .3s;
+}
+
+.pregunta-test label,
+.interactivo-bloque label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--texto);
+}
+
+/* CAMPOS DE TEXTO */
+
+.interactivo select,
+.interactivo textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #D8D3CC;
+    border-radius: 9px;
+    background: #FFFFFF;
+    color: #34343D;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.interactivo textarea {
+    resize: vertical;
+    margin-bottom: 18px;
+}
+
+/* BOTONES INTERACTIVOS */
+
+.boton-interactivo,
+.boton-secundario {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 25px;
+    margin-top: 15px;
+    margin-right: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.boton-interactivo {
+    background: linear-gradient(90deg, #514B59, #80658D);
+    color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(81, 75, 89, .20);
+}
+
+.boton-interactivo:hover {
+    background: linear-gradient(90deg, #D52CCB, #4541D9);
+    transform: translateY(-3px);
+}
+
+.boton-secundario {
+    background: #EDE5F5;
+    color: #514B59;
+}
+
+.boton-secundario:hover {
+    background: #DCD5E2;
+}
+
+.nota-test {
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.juego-pregunta h4 {
+    color: var(--principal);
+    font-size: 18px;
+}
+
+/* =========================================
+   14. ANIMACIÓN
+========================================= */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   15. ADAPTACIÓN A TABLET
+========================================= */
+
+@media (max-width: 850px) {
+
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero-img {
+        flex: 1 1 100%;
+    }
+}
+
+/* =========================================
+   16. ADAPTACIÓN A CELULARES
+========================================= */
+
+@media (max-width: 700px) {
+
+    .interactivo {
+        width: 94%;
+    }
+
+    .interactivo-bloque {
+        padding: 20px;
+    }
+
+    .interactivo-encabezado h2 {
+        font-size: 25px;
+    }
+
+    .emociones-selector {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .boton-interactivo,
+    .boton-secundario {
+        width: 100%;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .hero {
+        padding: 55px 6%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .seccion,
+    .consejos,
+    .escolar,
+    .actividades,
+    .test {
+        padding: 50px 6%;
+    }
+
+    .grid-emociones {
+        grid-template-columns: 1fr;
+    }
+
+    .card img {
+        height: 210px;
+    }
+
+    .detalle-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resultado {
+        padding: 20px;
+    }
+
+    .detalle-emocion h2 {
+        font-size: 26px;
+    }
+
+    nav a,
+    .menu a {
+        font-size: 11px;
+    }
+}
+/* BORDES PARA IRA Y ANTICIPACIÓN */
+
+.card.ira {
+    border: 2px solid #E34D3E;
+    border-radius: 20px;
+}
+
+.card.anticipacion {
+    border: 2px solid #E5A12B;
+    border-radius: 20px;
+}
